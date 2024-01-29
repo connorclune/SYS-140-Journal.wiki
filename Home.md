@@ -12,3 +12,9 @@ Software: the programs and other operating information used by a computer
 Two commands:
 I imported a virtual machine onto the computers in the lab
 I downloaded Ubuntu Linux and created a virtual using this Operating System
+
+Tech Journal - Data Types and Representation:
+
+Converting binary to decimal is relatively simple, you add the powers of two, which are indicated by 1s and 0s. If there is a 1, you add that power of 2, if there is a zero, you don’t.
+Converting hexadecimal to decimal is slightly more complicated, as there are both numbers and letters, however the main idea is similar. You multiply each number by the power of 16 in the position it holds, and then add each number to get your desired answer.
+I did not notice any patterns with the “float toy” section, though I may just not have been perceptive enough.
