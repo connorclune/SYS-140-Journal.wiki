@@ -18,3 +18,21 @@ Tech Journal - Data Types and Representation:
 Converting binary to decimal is relatively simple, you add the powers of two, which are indicated by 1s and 0s. If there is a 1, you add that power of 2, if there is a zero, you don’t.
 Converting hexadecimal to decimal is slightly more complicated, as there are both numbers and letters, however the main idea is similar. You multiply each number by the power of 16 in the position it holds, and then add each number to get your desired answer.
 I did not notice any patterns with the “float toy” section, though I may just not have been perceptive enough.
+
+Lab Journal - Process Monitor:
+
+1. Define 3 terms or concepts used in this lab:
+
+Process - a process is a program instance handled by the CPU
+
+The “Waiting” Process - the waiting process is when something can be ran by the CPU but needs to wait for the CPU to execute it
+
+Crash - a computer program such as a software application or an operating system stops functioning properly and exits
+
+2. For each process in the main window, what does the Process Monitor display(column headers), other than the Process ID (PID) and explain what these are (you can look these up in an outside resource)?
+
+The other headers include: CPU, Private Bytes, and Working Set.
+The CPU shows how much of the CPU that the program is utilizing
+Private bytes “indicates the total amount of memory that a process has allocated, not including memory shared with other processes” via Google
+The Working Set “contains the most recent pages in RAM that have been allocated by a specific process” via Google
+
