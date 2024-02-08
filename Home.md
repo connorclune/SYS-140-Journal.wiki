@@ -36,3 +36,26 @@ The CPU shows how much of the CPU that the program is utilizing
 Private bytes “indicates the total amount of memory that a process has allocated, not including memory shared with other processes” via Google
 The Working Set “contains the most recent pages in RAM that have been allocated by a specific process” via Google
 
+Volatility lab journal: 
+ 
+1. What does the program Volatility or vol.exe do?
+
+This program allows you to directly access the contents of memory.
+
+2. What are images on computer disks and RAM?
+
+Images in disks and RAM are effectively snapshots of what was present in the RAM or disk at that current time.
+
+3. When discussing computer commands, what is syntax?
+	
+Syntax is the language with which we communicate with the computer, i.e. what we type in as commands and what the computer understands.
+
+4. When discussing computer commands, what is a path?
+
+A path is “the specific location or route through which a file or directory can be accessed within a file system” via Google.
+
+5. What does it mean to extract a file?
+To extract a file is to remove the file into its smaller, intentional size and components.
+
+6. What is a memory dump?
+A memory dump is the placement of an image (of RAM or of a disk) into a folder or other file.
