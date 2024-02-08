@@ -19,6 +19,14 @@ Converting binary to decimal is relatively simple, you add the powers of two, wh
 Converting hexadecimal to decimal is slightly more complicated, as there are both numbers and letters, however the main idea is similar. You multiply each number by the power of 16 in the position it holds, and then add each number to get your desired answer.
 I did not notice any patterns with the “float toy” section, though I may just not have been perceptive enough.
 
+Lab Journal - The CPU: 
+1. What must you do with data in order for a CPU to perform functions on it?
+Data must be represented in a language that can be understood by the CPU, i.e. data must be in binary.
+2. Where does data go while the CPU is working on it?
+Data is stored in registers while the CPU determines what must be done.
+3. What are flags and what are they used for?
+Flags are used to denote the current state or value of data.
+
 Lab Journal - CPU & Motherboard:
 1. https://ark.intel.com/ gives you CPU Specifications, Supplemental Information, Memory Specifications, GPU Specifications, Expansion Options, Package Specifications, Advanced Technologies, and Security & Reliability for every CPU. Which sections has information on:
 Encryption technologies built in to CPU.
