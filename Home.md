@@ -19,6 +19,22 @@ Converting binary to decimal is relatively simple, you add the powers of two, wh
 Converting hexadecimal to decimal is slightly more complicated, as there are both numbers and letters, however the main idea is similar. You multiply each number by the power of 16 in the position it holds, and then add each number to get your desired answer.
 I did not notice any patterns with the “float toy” section, though I may just not have been perceptive enough.
 
+Lab Journal - CPU & Motherboard:
+1. https://ark.intel.com/ gives you CPU Specifications, Supplemental Information, Memory Specifications, GPU Specifications, Expansion Options, Package Specifications, Advanced Technologies, and Security & Reliability for every CPU. Which sections has information on:
+Encryption technologies built in to CPU.
+                Security and Reliability
+ The types of graphics output the CPU is capable of.
+		GPU Specifications
+ Integrated Audio
+		I could not find anything related to audio
+ The maximum number of CPUs supported.
+		Package Specifications
+2. How might it be helpful to use a tool like the CPU stress test we used in part 2 of this lab?
+These tools can help you preemptively know your CPU’s limits before actively stressing your computer and causing permanent damage.
+3. What are the names of the processors you referenced in this lab. Some were manufactured by Intel, one was of your choosing.
+The Intel Xeon and Intel Celeron CPUs were referenced in the lab, and I referenced the AMD Zen 2 CPU used in the PS5.
+
+
 Lab Journal - Process Monitor:
 
 1. Define 3 terms or concepts used in this lab:
@@ -36,7 +52,7 @@ The CPU shows how much of the CPU that the program is utilizing
 Private bytes “indicates the total amount of memory that a process has allocated, not including memory shared with other processes” via Google
 The Working Set “contains the most recent pages in RAM that have been allocated by a specific process” via Google
 
-Volatility lab journal: 
+Lab Journal - Volatility: 
  
 1. What does the program Volatility or vol.exe do?
 
