@@ -22,6 +22,18 @@ Converting hexadecimal to decimal is slightly more complicated, as there are bot
 I did not notice any patterns with the “float toy” section, though I may just not have been perceptive enough.
 
 
+Reading Journal - Intro to Number Systems
+
+A number system can be used to create any number using the base of another number as its benchmark measurement. Base 10 is what we’re most familiar with as we’re taught it from birth. The concept of “zero” in bases is incredibly important since it acts as a placeholder for other numbers.
+
+Binary is important because it simplifies the process to only two states; 1 or 0. This is especially important because computers run off of binary interpretations and electrical pulses. Octal and Hexadecimal are also important, more so with the latter than the former.
+
+In Binary, numbers can be represented as negative using the Two’s Complement method, wherein the digit furthest to the left represents its value in a negative sense when it is represented as 1.
+
+Hexadecimal notation can encompass a much broader range of numbers with less digits overall. It can be translated to and from binary with ease.
+
+
+
 Lab Journal - The CPU: 
 1. What must you do with data in order for a CPU to perform functions on it?
 Data must be represented in a language that can be understood by the CPU, i.e. data must be in binary.
