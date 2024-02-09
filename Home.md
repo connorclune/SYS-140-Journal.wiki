@@ -3,7 +3,8 @@ Welcome to the SYS-140-Journal wiki!
 Textbook:
 https://www.oreilly.com/library/view/complete-comptia-a/9780134393193/title.html
 
-Tech Journal - Accessing Virtual Machines:
+
+Lab Journal - Accessing Virtual Machines:
 
 To begin this lab, I downloaded a software called VMware Workstation Pro. This allows for the simulation of computers on our computer which will allow us to potentially harm this fake computer instead of our real computer. We downloaded two versions - one being for Windows 10, and the other being for Linux.
 Two words regarding virtual machines:
@@ -13,11 +14,13 @@ Two commands:
 I imported a virtual machine onto the computers in the lab
 I downloaded Ubuntu Linux and created a virtual using this Operating System
 
-Tech Journal - Data Types and Representation:
+
+Lab Journal - Data Types and Representation:
 
 Converting binary to decimal is relatively simple, you add the powers of two, which are indicated by 1s and 0s. If there is a 1, you add that power of 2, if there is a zero, you don’t.
 Converting hexadecimal to decimal is slightly more complicated, as there are both numbers and letters, however the main idea is similar. You multiply each number by the power of 16 in the position it holds, and then add each number to get your desired answer.
 I did not notice any patterns with the “float toy” section, though I may just not have been perceptive enough.
+
 
 Lab Journal - The CPU: 
 1. What must you do with data in order for a CPU to perform functions on it?
@@ -26,6 +29,7 @@ Data must be represented in a language that can be understood by the CPU, i.e. d
 Data is stored in registers while the CPU determines what must be done.
 3. What are flags and what are they used for?
 Flags are used to denote the current state or value of data.
+
 
 Lab Journal - CPU & Motherboard:
 1. https://ark.intel.com/ gives you CPU Specifications, Supplemental Information, Memory Specifications, GPU Specifications, Expansion Options, Package Specifications, Advanced Technologies, and Security & Reliability for every CPU. Which sections has information on:
@@ -59,6 +63,7 @@ The other headers include: CPU, Private Bytes, and Working Set.
 The CPU shows how much of the CPU that the program is utilizing
 Private bytes “indicates the total amount of memory that a process has allocated, not including memory shared with other processes” via Google
 The Working Set “contains the most recent pages in RAM that have been allocated by a specific process” via Google
+
 
 Lab Journal - Volatility: 
  
