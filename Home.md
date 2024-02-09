@@ -71,10 +71,15 @@ The Intel Xeon and Intel Celeron CPUs were referenced in the lab, and I referenc
 Reading Journal - Memory: 
 
 When planning a memory installation or upgrade, what must you determine first?
-	Prior to a memory installation or upgrade, one must determine the amount of memory you have to begin with, the maximum amount of slots available and how many are currently in use, and the maximum amount of RAM supported by the motherboard.
+	
+Prior to a memory installation or upgrade, one must determine the amount of memory you have to begin with, the maximum amount of slots available and how many are currently in use, and the maximum amount of RAM supported by the motherboard.
+
 What is Windows Disk Caching?
+
 Windows Disk Caching is the action of allocating memory on the disk drive to be used as RAM. 
+
 Give an example of Flash Memory and why it is used instead of RAM memory.
+
 An example of Flash Memory is downloading songs onto an iPod Shuffle 1st generation. This device could be plugged into a computer via USB and could download songs and other .mp3 files. The files would remain on the iPod and could be repeated back to the user on demand.
 
 
