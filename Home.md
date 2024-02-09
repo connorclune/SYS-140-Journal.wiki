@@ -33,6 +33,15 @@ In Binary, numbers can be represented as negative using the Two’s Complement m
 Hexadecimal notation can encompass a much broader range of numbers with less digits overall. It can be translated to and from binary with ease.
 
 
+Reading Journal - Processors:
+1. What are the types of cache in the processor and what do they do?
+There are three types of cache in and around the processor. First is the quickest of the three, the L1, L2, and L3 cache, which are all located in or near the main CPU housing. The second cache is RAM, which is located on the motherboard, and is slower than the previous. The final is a hard drive, which is located furthest from the CPU, indicating that it is the slowest option of the three.
+2. What is the difference between a CPU and a GPU? How do they process information differently?
+The CPU works with hard data and contains a relatively small amount of cores, while the GPU works on video and graphical data and houses hundreds of smaller cores.
+3.What are three different things used to cool processors?
+Three different types of cooling for processors include heat sinks, air cooling via fans, and thermal pastes/pads.
+
+
 
 Lab Journal - The CPU: 
 1. What must you do with data in order for a CPU to perform functions on it?
