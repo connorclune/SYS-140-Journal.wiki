@@ -126,3 +126,22 @@ To extract a file is to remove the file into its smaller, intentional size and c
 
 6. What is a memory dump?
 A memory dump is the placement of an image (of RAM or of a disk) into a folder or other file.
+
+Lab Journal - RAID:
+1. What are the two things that RAID achieves?
+
+RAID can increase the speed of which that information can be stored and received, while also adding a layer of protection to your data.
+
+2. Which RAID configurations are used to protect DATA?
+
+RAID configurations 1, 5, and 10 are all used to protect data.
+
+3. Which RAID configurations improve performance?
+
+RAID configuration 0 improves read AND write speed at the same pace, configuration 1 improves only read speed, configuration 5 increases only read speed, and configuration 10 improves read AND write speed, but improves read speed by double the amount it improves the write speed.
+
+4. What is "fault tolerance"?
+
+Fault tolerance is the ability for drives to fail and for the data in these drives to remain intact.
+
+
