@@ -147,13 +147,19 @@ Fault tolerance is the ability for drives to fail and for the data in these driv
 
 Reading Journal - Computer Design and Troubleshooting:
 
-What are POST codes?
+1. What are POST codes?
+
 A POST - Power On Self Test, is a means of running diagnostics, and the POST codes are two-digit hexadecimal coding that is output to a specific device called a POST test card.
-What is the BIOS?
+
+2. What is the BIOS?
+
 The BIOS - Basic Input/Output System, is the portion of the computer that enables the entire computer to power on. On top of this, it also is in charge of the flow of information to and from the computer operating system and hardware.
 
-What is the difference between a thin client and a desktop workstation(thick client)?
+3. What is the difference between a thin client and a desktop workstation(thick client)?
+
 Thin clients are clients that act through remote access of a server. They typically do not have hard drives, memory, or fans. Thick clients are clients that operate more individually and do not require a server to store information for them. They contain their own hard drives, memory, and fans, while allowing for their own operating system, storage, and utilization without necessarily having access to the internet.
-What are the important factors when selecting a power supply?
+
+4. What are the important factors when selecting a power supply?
+
 It is important to consider the size, amperage, protection, and efficiency of the power supply. The power supply is a terribly important aspect of a machine, and should not be carelessly chosen.
 
