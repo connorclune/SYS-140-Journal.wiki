@@ -176,3 +176,32 @@ You must have a power supply unit that outputs enough power to support the entir
 3. When selecting a case, name 3 factors to consider?
 
 You must consider the form factor of the case which allows for the motherboard to sit in the case correctly, there must be an appropriate amount of area to add cooling for the case, and there must be enough internal drive bays for you to place HDDs (if you plan to do so).
+
+Lab Journal - Hardware Compatibility:
+
+1. What are case form factors and list three.
+
+
+Case form factors are the supported size of the motherboards of a case, along with how it is mounted inside the case. Three form factors include: mITX, mATX, and ATX.
+
+2. What is a socket for the CPU list three types.
+
+
+A socket is the size of the CPU that specifies what motherboards it can be used with. Three types of sockets include: LGA 1200, LGA 1151, and socket AM4.
+3. What is a heat sink.
+
+
+A heat sink is a device that allows for the passive cooling of an object through the dissipation of heat through air and/or some other medium.
+
+4. With respect to computers, what is a chassis?
+
+
+The chassis is the case of a computer that holds every piece of hardware within.
+
+5. When building a computer, why is electrical power considered and how is it measured?
+
+
+Electrical power is considered because if your computer doesn’t get enough power, it may shut down. On the contrary, if it gets too much, it may short circuit. It is measured in Watts and the Power Supply Unit is what regulates this energy.
+
+
+
