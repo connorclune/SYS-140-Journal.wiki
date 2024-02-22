@@ -163,3 +163,16 @@ Thin clients are clients that act through remote access of a server. They typica
 
 It is important to consider the size, amperage, protection, and efficiency of the power supply. The power supply is a terribly important aspect of a machine, and should not be carelessly chosen.
 
+Lab Journal - Picking Parts:
+
+1. When selecting a CPU, what are 2 specifications that might prevent compatibility with software?
+
+It’s imperative that you use the same BIOS generation in both the motherboard and the CPU, otherwise they will not properly interact. It is also important to consider the socket size of the CPU when choosing a motherboard, as this will prevent the CPU from fitting into the motherboard. 
+
+2. Name 2 factors that might limit which Graphics Card (GPU) you might select?
+
+You must have a power supply unit that outputs enough power to support the entire machine as well as the graphics card. Along with this, you must ensure that your case will be able to fit your graphics card, as this can prevent you from choosing a card that is bulky.
+
+3. When selecting a case, name 3 factors to consider?
+
+You must consider the form factor of the case which allows for the motherboard to sit in the case correctly, there must be an appropriate amount of area to add cooling for the case, and there must be enough internal drive bays for you to place HDDs (if you plan to do so).
