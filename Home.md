@@ -204,4 +204,16 @@ The chassis is the case of a computer that holds every piece of hardware within.
 Electrical power is considered because if your computer doesn’t get enough power, it may shut down. On the contrary, if it gets too much, it may short circuit. It is measured in Watts and the Power Supply Unit is what regulates this energy.
 
 
+Lab Journal - System Admin - Event Viewer and Task Scheduler:
+
+1. Explain how someone might use the Task Scheduler maliciously. 
+
+
+Someone may install malicious software onto your computer that remains dormant until it is called to start by the scheduler.
+
+2.How might the Event Viewer be useful when investigating a security incident?
+
+
+Not only does the Event Viewer provide a list of every single item matching the associated description, it provides the time the process or event happened too. This can help identify exactly when a security incident occurs.
+
 
