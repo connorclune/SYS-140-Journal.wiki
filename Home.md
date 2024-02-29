@@ -211,7 +211,7 @@ Lab Journal - System Admin - Event Viewer and Task Scheduler:
 
 Someone may install malicious software onto your computer that remains dormant until it is called to start by the scheduler.
 
-2.How might the Event Viewer be useful when investigating a security incident?
+2. How might the Event Viewer be useful when investigating a security incident?
 
 
 Not only does the Event Viewer provide a list of every single item matching the associated description, it provides the time the process or event happened too. This can help identify exactly when a security incident occurs.
