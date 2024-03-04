@@ -204,6 +204,7 @@ The chassis is the case of a computer that holds every piece of hardware within.
 Electrical power is considered because if your computer doesn’t get enough power, it may shut down. On the contrary, if it gets too much, it may short circuit. It is measured in Watts and the Power Supply Unit is what regulates this energy.
 
 Lab Journal - System Admin Tools:
+
 Tools used and their functions include:
 1. PsInfo - gathers information about the local and/or remote systems
 2. PsList - can list a variety of sensitive detail about the system
