@@ -203,6 +203,15 @@ The chassis is the case of a computer that holds every piece of hardware within.
 
 Electrical power is considered because if your computer doesn’t get enough power, it may shut down. On the contrary, if it gets too much, it may short circuit. It is measured in Watts and the Power Supply Unit is what regulates this energy.
 
+Lab Journal - System Admin Tools:
+Tools used and their functions include:
+1. PsInfo - gathers information about the local and/or remote systems
+2. PsList - can list a variety of sensitive detail about the system
+3. Disk Usage - reports the disk space usage for the directory you specify
+4. Bginfo - automatically displays relevant information about a Windows computer on the desktop's background
+5. Diskview - shows you a graphical map of your disk, allowing you to determine where a file is located or, by clicking on a cluster, seeing which file occupies it
+6. Psloggedon - displays both the locally logged on users and users logged on via resources for either the local computer, or a remote one
+
 
 Lab Journal - System Admin - Event Viewer and Task Scheduler:
 
