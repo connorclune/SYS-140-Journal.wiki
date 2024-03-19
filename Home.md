@@ -227,3 +227,12 @@ Someone may install malicious software onto your computer that remains dormant u
 Not only does the Event Viewer provide a list of every single item matching the associated description, it provides the time the process or event happened too. This can help identify exactly when a security incident occurs.
 
 
+Reading Journal - Networking:
+
+Network Topology: the overall landscape of all of the devices in a network and how they are connected to each other
+
+1. LAN: A network localized in a building, small group of buildings, or some small area
+2. WAN: A network encompassing multiple towns, cities, or anything spanning a large area
+3. OSI Model: The OSI model is a theoretical model where the process of communication between networks are divided into layers of protocols
+4. MAC Address: The media access control (MAC) address is unique to each and every device on a network. It is used for identification purposes on the network 
+5. IP Address: IPv4 and IPv6 are identifying addresses for each and every device that has access to a network. IPv4 is an outdated system that can only encompass a relatively small number of devices (~4.3 billion devices), whereas IPv6 can hold trillions more devices
