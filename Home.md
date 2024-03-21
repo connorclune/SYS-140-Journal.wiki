@@ -241,14 +241,18 @@ Lab Journal - Input/Output 2
 Explain how these tests might help troubleshoot system performance.
 
 1. iotop
-	The iotop command can used for troubleshooting problems involving the disk and its usage.
+
+The iotop command can used for troubleshooting problems involving the disk and its usage.
 
 2. ioping
-	This command returns the latency of the disks in the machine.
+
+This command returns the latency of the disks in the machine.
 
 3. iostat
-	This commands runs a test that views the physical and logical devices connected that use an I/O stream.
+
+This commands runs a test that views the physical and logical devices connected that use an I/O stream.
 
 4. sysbench
-	Allows for the benchmarking of certain hardware or software like the cpu or memory.
+
+Allows for the benchmarking of certain hardware or software like the cpu or memory.
 
