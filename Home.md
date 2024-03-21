@@ -258,22 +258,27 @@ Allows for the benchmarking of certain hardware or software like the cpu or memo
 
 Lab Journal - Input/Output 1:
 Define or explain the following:
+
 1. Performance Monitor
 
 
 Performance monitor is the application that monitors plenty of the systems fundamentals like the CPU performance and memory, and displays their performance over time in a graph.
+
 2. Interrupt Requests
 
 
 Interrupt requests are used in order to temporarily halt a process, allowing for a more important process to be run in the meantime.
+
 3. I/O port
 
 
 The computer I/O ports are typically located the backend of the machine, and allow for outside information transported via hardware into the machine.
+
 4. What are counters used for?
 
 
 Counters are used to measure how many times a certain event has happened.
+
 5. What is a Data Collector Set and how might it be used?
 
 
