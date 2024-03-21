@@ -236,7 +236,7 @@ Reading Journal - Networking:
 5. MAC Address: The media access control (MAC) address is unique to each and every device on a network. It is used for identification purposes on the network 
 6. IP Address: IPv4 and IPv6 are identifying addresses for each and every device that has access to a network. IPv4 is an outdated system that can only encompass a relatively small number of devices (~4.3 billion devices), whereas IPv6 can hold trillions more devices
 
-Lab Journal - Input/Output 2
+Lab Journal - Input/Output 2:
 
 Explain how these tests might help troubleshoot system performance.
 
