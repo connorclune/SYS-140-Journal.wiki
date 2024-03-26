@@ -284,4 +284,15 @@ Counters are used to measure how many times a certain event has happened.
 
 A Data Collector Set is an organized collection of the performance of a machine. They can be scheduled allowing for collections of data at certain times.
 
+Reading Journal - Scripting
+
+**Operating systems** are used as the bridge between the hardware and software, and the bridge between the user and the computer. They allow for (typically) easy access to the insides of the computer, such as files stored on the drives, or the performance of the software.
+
+**Command prompts** are the text that shows up when the computer anticipates the user to type a command. They are entered via text.
+
+The **desktop** of a computer is where the user interacts with the operating system. It is the main piece of the GUI, or graphical user interface.
+
+**Powershell** is a form of command line interface limited to Windows devices that helps those involved with commands to automate functions by utilizing scripts.
+
+A **root directory** is the source of all files on a disk. There can be multiple root directories on a computer so long as you have multiple drives. The initial root directory of any given pc is the C drive, otherwise known as C:\
 
