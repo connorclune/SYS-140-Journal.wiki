@@ -284,7 +284,7 @@ Counters are used to measure how many times a certain event has happened.
 
 A Data Collector Set is an organized collection of the performance of a machine. They can be scheduled allowing for collections of data at certain times.
 
-Reading Journal - Scripting
+Reading Journal - Scripting:
 
 **Operating systems** are used as the bridge between the hardware and software, and the bridge between the user and the computer. They allow for (typically) easy access to the insides of the computer, such as files stored on the drives, or the performance of the software.
 
