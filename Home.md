@@ -329,4 +329,13 @@ When creating PowerShell scripts, you need to add the “.ps1” extension at th
 
 Adding a variable to a script allows you to integrate user input.
 
+Lab Journal - Scripting #2
+
+Bash files use the “.sh” extension, while python files use the “.py” extension.
+
+Bash files must start with “shebang”.
+
+The “#” symbol is used to comment out lines of code, allowing for context to be written into your code.
+
+It is necessary to include python3 before the script name because Linux’s default file executable is bash, and the “python3” lets Linux realize that you are trying to execute a python script.
 
