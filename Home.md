@@ -321,4 +321,12 @@ The **desktop** of a computer is where the user interacts with the operating sys
 
 A **root directory** is the source of all files on a disk. There can be multiple root directories on a computer so long as you have multiple drives. The initial root directory of any given pc is the C drive, otherwise known as C:\
 
+Lab Journal - Scripting #1
+
+Cmdlets are commands native to PowerShell, and they’re named in a ‘verb-and-noun’ pair.
+
+When creating PowerShell scripts, you need to add the “.ps” extension at the end.
+
+Adding a variable to a script allows you to integrate user input.
+
 
