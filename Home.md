@@ -339,3 +339,20 @@ The “#” symbol is used to comment out lines of code, allowing for context to
 
 It is necessary to include python3 before the script name because Linux’s default file executable is bash, and the “python3” lets Linux realize that you are trying to execute a python script.
 
+Lab Journal - Linux Lab
+
+1. The ‘make’ command allows for an executable to be created, compiling the file too.
+
+2. It is helpful for the source code to be available because anyone who discovers an error and has the knowledge to fix it has the ability to do so.
+
+3. Source code is the initial code written for the process to function. The source code for Linux is publicized, and therefore anyone can access it and make any changes they desire.
+
+4. A binary is a file that can be run by the computer that has previously been compiled.
+
+Lab Journal - File Permissions
+
+1. The ‘read’ permission protects the confidentiality of files. When it is not permitted, the user cannot access what the file says.
+
+2. The ‘write’ permission will protect the integrity of files. Without the write permission, one cannot edit what the file says.
+
+3. Without preventing users from running certain programs and scripts, the availability of a system can be compromised through potential malware and/or viruses that could be accidentally installed.
