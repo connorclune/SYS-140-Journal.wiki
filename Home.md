@@ -236,6 +236,31 @@ Reading Journal - Networking:
 5. MAC Address: The media access control (MAC) address is unique to each and every device on a network. It is used for identification purposes on the network 
 6. IP Address: IPv4 and IPv6 are identifying addresses for each and every device that has access to a network. IPv4 is an outdated system that can only encompass a relatively small number of devices (~4.3 billion devices), whereas IPv6 can hold trillions more devices
 
+Lab Journal - Networking #2
+
+Process Name: Lists the name of the running process
+
+Process ID: The unique number given to the running process used for identification purposes
+
+Protocol: Shows the protocol the process is using - will be either TCP or UDP
+
+State: Displays the current state of the process, including but not limited to ESTABLISHED, CLOSED, and LISTENING
+
+Local Address: Displays the IP address of the local network that acts as the host connection for everything else to filter through
+
+Local Port: The local port is the port that the network is hosted through
+
+Remote Address: The address of the remote computer that the host computer is accessing
+
+Remote Port: The port of the remote computer that the host computer is accessing
+
+Create Time: The date and time that the process was created
+
+Module Name: The name of the program
+
+Sent Packets: The amount of packets that have been sent to the program
+
+
 Lab Journal - Input/Output 2:
 
 Explain how these tests might help troubleshoot system performance.
@@ -295,4 +320,5 @@ The **desktop** of a computer is where the user interacts with the operating sys
 **Powershell** is a form of command line interface limited to Windows devices that helps those involved with commands to automate functions by utilizing scripts.
 
 A **root directory** is the source of all files on a disk. There can be multiple root directories on a computer so long as you have multiple drives. The initial root directory of any given pc is the C drive, otherwise known as C:\
+
 
