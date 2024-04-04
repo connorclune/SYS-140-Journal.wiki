@@ -325,7 +325,7 @@ Lab Journal - Scripting #1
 
 Cmdlets are commands native to PowerShell, and they’re named in a ‘verb-and-noun’ pair.
 
-When creating PowerShell scripts, you need to add the “.ps” extension at the end.
+When creating PowerShell scripts, you need to add the “.ps1” extension at the end.
 
 Adding a variable to a script allows you to integrate user input.
 
