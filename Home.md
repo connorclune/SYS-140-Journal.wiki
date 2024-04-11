@@ -356,3 +356,12 @@ Lab Journal - File Permissions
 2. The ‘write’ permission will protect the integrity of files. Without the write permission, one cannot edit what the file says.
 
 3. Without preventing users from running certain programs and scripts, the availability of a system can be compromised through potential malware and/or viruses that could be accidentally installed.
+
+Lab Journal - Hacking your MAC:
+
+For your MAC address, the Hexadecimal number system is used.
+
+When a MAC address is stored on a ROM, it cannot be changed because it is hardcoded into the hardware of the device.
+
+If someone were to hack their MAC, their IP address would most likely be used as an identifiable trace left behind.
+
