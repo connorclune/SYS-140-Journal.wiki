@@ -359,9 +359,16 @@ Lab Journal - File Permissions
 
 Lab Journal - Hacking your MAC:
 
-For your MAC address, the Hexadecimal number system is used.
+1. For your MAC address, the Hexadecimal number system is used.
 
-When a MAC address is stored on a ROM, it cannot be changed because it is hardcoded into the hardware of the device.
+2. When a MAC address is stored on a ROM, it cannot be changed because it is hardcoded into the hardware of the device.
 
-If someone were to hack their MAC, their IP address would most likely be used as an identifiable trace left behind.
+3. If someone were to hack their MAC, their IP address would most likely be used as an identifiable trace left behind.
 
+Lab Journal - Cracking Passwords:
+
+1. The ‘zip2john’ command is a stock command for Kali that decodes the hash of a zipped file, storing it in plain text in another file.
+
+2. The ‘john’ utility is the actual cracking command that determines a password with a matching hash of the file with the plain text hash.
+
+3. The most obvious factor that affects the speed of a password being cracked is the length.
