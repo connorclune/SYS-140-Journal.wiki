@@ -372,3 +372,42 @@ Lab Journal - Cracking Passwords:
 2. The ‘john’ utility is the actual cracking command that determines a password with a matching hash of the file with the plain text hash.
 
 3. The most obvious factor that affects the speed of a password being cracked is the length.
+
+Final Journal:
+
+Data Types and Representations:
+* Computers need a simple language to understand what we want them to do. Thus, binary, a system of switches to be either considered on or off, was born. It uses a base-2 system - 0 and 1. Hexadecimal is another language that computers understand utilizing a base-16 system - 0 through 9, and A through F. Boolean Values are similar to the binary representation system, however instead of 0 or 1, it is represented as ‘True’ or ‘False’.
+
+Processors:
+* Processors are one of the vital components of the system. They process the instructions and data that is necessary for a system to run. To run, it needs electricity in pulses that are pulsed through the system by the clock, and are measured in Hertz. Producing these pulses generates heat that must be cooled. Cooling processes like fans or heat sinks allow for a better dissipation of heat.
+
+Processes:
+* A process is any sort of instance that is handled by the CPU. Processes must be managed by the CPU, hence the name of process management. Process management involves not only the prioritization of certain tasks but also the communication between processes and hardware, resource rationing, and more. On top of this, process scheduling allows for a queue to be created of processes that will be completed.
+
+Secondary Storage:
+* Secondary storage such as a disc drive is utilized in order to allow more information to be stored on the machine. Volumes are the general title for any storage, as they are a logical unit identified by and interacted through the operating system. A partition is a drive that has been split to create multiple storage areas.
+
+System Integration:
+* The integration of a system is the process of connecting and making the pieces function together as a whole. In order to integrate successfully, the hardware must all be compatible with one another, such as the CPU being a different size than the motherboard allows, or the chipset of the RAM not compatible with the CPU. RAM or random access memory is the active storage of information that is forgotten when the PC is powered off. It must have a suitable speed that the CPU can handle in Hertz.
+
+System Administration Tools:
+* System tools are necessary to troubleshoot and maintain the computer. Task manager is the tool that shows the allocation of the CPU, GPU, discs, and network, and memory. Task scheduler is another important tool that can be useful in scheduling tasks for recurring or specific dates and/or times.
+
+Input / Output:
+* Input/output is the process of taking information via external input to deliver some form of output. Keyboards, mice, and microphones are all versions of input that the computer must work with. Data transfer for I/O is limited to serial and parallel communication, where serial transfers the information in succession with each bit of information, and parallel allows for data to be transferred all at once through multiple wires.
+
+Networking:
+* To be networked is to be woven together in order for everything to be connected to one another. This can be exemplified by a WAN, or wide area network like a service provider. Obviously, computers of all kinds need some sort of identification, which can come in the form of an IP address. IP addresses are numbers given to devices in order to provide some form of address system on the internet.
+
+Scripting:
+* Scripting is the process of writing code that can be executed by the computer. Command line interfaces are direct routes to the computer via text, however you must be familiar with the commands that the computer understands. There exist multiple languages that computers understand, such as Python, C++, Powershell, and Maya to name a few.
+
+Linux:
+* Linux is a very popular operating system that is utilized by plenty of devices and websites across the globe. Its performance is higher than most others and is free to use. Linux by itself is technically a kernel of an operating system, but is commonly referred to as an operating system when combined with GNU (aka GNU/Linux). Linux is open source and allows for ‘distributions’ of the kernel to be used and modified to any user’s will, so long as they can code it.
+
+Security:
+* For a computer to be secure is for information to be preserved and protected. This is important because sensitive information may be accessed by unwarranted individuals. For this to happen, there must exist a weakness or vulnerability in the security. Firewalls are one way to increase security of a computer. They filter through and block the flow of information from the internet. Another form of security is software that actively searches for malware such as Microsoft Defender.
+
+Digital Forensics:
+* The process of tracking the events of the past through digital footprints is digital forensics. Digital footprints do exist, but can be made difficult to track since the data left behind does not always exist. For example, devices may save the websites you’ve been to or what apps you’ve opened. Investigations can be conducted through a variety of means, but the most iconic is that of hacks wherein a system has been abused by a vulnerability and the data left behind can be used to track the suspect.
+
